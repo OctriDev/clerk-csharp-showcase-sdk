@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevClerk/OctridevClerk.csproj" />
+    <Project Path="src/OctridevClerk.Cli/OctridevClerk.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevClerk.Tests/OctridevClerk.Tests.csproj" />
+  </Folder>
+</Solution>
